@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "observatoire-conversions": {
+      "type": "http",
+      "url": "https://observatoiredesconversions.fr/api/mcp"
+    }
+  }
+}
