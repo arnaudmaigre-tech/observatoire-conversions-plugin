@@ -1,0 +1,22 @@
+{
+  "name": "observatoire-conversions",
+  "version": "1.0.0",
+  "description": "Instructions pour interroger les témoignages, analyses et ressources de l'observatoire des conversions chrétiennes « Mieux se comprendre pour mieux s'apprécier ».",
+  "author": {
+    "name": "Observatoire des conversions chrétiennes"
+  },
+  "homepage": "https://observatoiredesconversions.fr",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "conversions",
+    "christianisme",
+    "temoignages",
+    "observatoire"
+  ],
+  "mcpServers": {
+    "observatoire": {
+      "type": "http",
+      "url": "https://observatoiredesconversions.fr/api/mcp"
+    }
+  }
+}
