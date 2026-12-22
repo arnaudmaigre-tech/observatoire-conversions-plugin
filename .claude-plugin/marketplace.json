@@ -1,0 +1,13 @@
+{
+  "name": "observatoire-conversions",
+  "owner": {
+    "name": "Observatoire des conversions chrétiennes"
+  },
+  "plugins": [
+    {
+      "name": "observatoire-conversions",
+      "source": "./",
+      "description": "Interroger les témoignages, analyses et sources de l’observatoire."
+    }
+  ]
+}
